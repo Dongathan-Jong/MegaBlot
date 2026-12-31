@@ -1,6 +1,7 @@
 # MegaBlot
+<img width="1352" height="462" alt="image" src="https://github.com/user-attachments/assets/08c5ae8e-e758-49f8-9c1a-a23d6719649b" />
 
-A pen plotter that can draw 30cm x 50cm! Controlled with an arduino and 4 stepper motors, it runs the GRBL firmware and uses the CNC shield with 4 a4988 stepper drivers.   
+A pen plotter that can draw 100cm x 52cm! Controlled with an arduino and 4 stepper motors, it runs the GRBL firmware and uses the CNC shield with 4 a4988 stepper drivers.   
   
 In total I spent around $200 CAD on this project, but it will cost way more if you buy it from the amazon links I provided. There are definitely cheaper alternatives online, and you can find them pretty easily through research.  
 
